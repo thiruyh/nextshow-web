@@ -1,14 +1,16 @@
 import type { Metadata, Viewport } from 'next';
-import { Inter } from 'next/font/google';
+import { Lexend } from 'next/font/google';
+import Link from 'next/link';
 import './globals.css';
 import { getLists } from '@/lib/data';
 import { fmtDate, statusText } from '@/lib/format';
-import { SITE_URL, ORG_NAME } from '@/lib/site';
+import { SITE_URL, ORG_NAME, NAV } from '@/lib/site';
+import { PLATFORMS, OTT_SLUG } from '@/lib/format';
 import type { SearchItem } from '@/lib/view';
 import { Providers } from '@/components/Providers';
 import { Header, BottomBar } from '@/components/Header';
 
-const inter = Inter({ subsets: ['latin'], weight: ['400', '500', '600', '700', '800'], display: 'swap', variable: '--font-inter' });
+const lexend = Lexend({ subsets: ['latin'], weight: ['300', '400', '500', '600', '700', '800'], display: 'swap', variable: '--font-lexend' });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -20,7 +22,7 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image' },
 };
 
-export const viewport: Viewport = { themeColor: '#09090B', width: 'device-width', initialScale: 1, viewportFit: 'cover' };
+export const viewport: Viewport = { themeColor: '#0B0B0F', width: 'device-width', initialScale: 1, viewportFit: 'cover' };
 
 export default async function RootLayout({ children, modal }: { children: React.ReactNode; modal: React.ReactNode }) {
   const { movies, people, news, asOf, upcoming, theatres, ott, byId } = await getLists();
@@ -45,16 +47,32 @@ export default async function RootLayout({ children, modal }: { children: React.
     })),
   ];
   return (
-    <html lang="en" className={inter.variable}>
+    <html lang="en" className={lexend.variable}>
       <body>
+        <div className="amb" aria-hidden="true" />
         <a className="skip" href="#main">Skip to content</a>
         <Providers minis={minis}>
           <Header index={index} />
           <main id="main">{children}</main>
           <footer className="foot">
             <div className="wrap">
-              <span>© 2026 NextShow.ai · Tamil and Tamil-dubbed films, in English · Updated {fmtDate(asOf, true)}</span>
-              <span>Every date and platform is confirmed by two or more independent sources. Positive news only.</span>
+              <div>
+                <Link className="logo brandl" href="/" aria-label="Next Show home">
+                  <span className="a">NEXT</span>
+                  <span className="b">SHOW</span>
+                  <small>.ai</small>
+                </Link>
+                <p>Tamil and Tamil-dubbed films, in English. Every date and platform is confirmed by two or more independent sources. Positive news only.</p>
+                <p>Updated {fmtDate(asOf, true)} · © 2026 NextShow.ai</p>
+              </div>
+              <nav aria-label="Sections">
+                <h4>Sections</h4>
+                {NAV.map((n) => <Link key={n.href} href={n.href}>{n.label}</Link>)}
+              </nav>
+              <nav aria-label="OTT platforms">
+                <h4>OTT platforms</h4>
+                {PLATFORMS.map((p) => <Link key={p} href={`/ott/${OTT_SLUG[p]}`}>{p}</Link>)}
+              </nav>
             </div>
           </footer>
           <BottomBar />

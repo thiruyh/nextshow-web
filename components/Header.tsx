@@ -35,8 +35,10 @@ export function Header({ index }: { index: SearchItem[] }) {
   return (
     <header className={`top${sopen ? ' sopen-on' : ''}`}>
       <div className="wrap">
-        <Link className="brand" href="/" aria-label="Next Show home">
-          <span className="mark" aria-hidden="true">N</span>NEXT SHOW
+        <Link className="logo" href="/" aria-label="Next Show home">
+          <span className="a" aria-hidden="true">NEXT</span>
+          <span className="b" aria-hidden="true">SH<Icon name="play" />W</span>
+          <small aria-hidden="true">.ai</small>
         </Link>
         <nav className="tabs" aria-label="Main">
           {NAV.map((n) => (
@@ -139,7 +141,7 @@ function SearchBox({ index, onDone }: { index: SearchItem[]; onDone: () => void 
           if (e.key === 'Escape') { setOpen(false); input.current?.blur(); }
         }}
       />
-      <kbd aria-hidden="true">/</kbd>
+      <button className="go" type="submit">SEARCH</button>
       {open && q.trim() && (
         <div className="sres" id="sres" role="listbox">
           {results.length ? (
@@ -162,12 +164,14 @@ export function BottomBar() {
   const active = section(usePathname());
   return (
     <nav className="bbar" aria-label="Sections">
-      {NAV.map((n) => (
-        <Link key={n.href} href={n.href} aria-current={active === n.href ? 'page' : undefined}>
-          <Icon name={n.icon} />
-          <span>{n.short}</span>
-        </Link>
-      ))}
+      <div className="bb">
+        {NAV.map((n) => (
+          <Link key={n.href} href={n.href} aria-current={active === n.href ? 'page' : undefined}>
+            <Icon name={n.icon} />
+            <span>{n.short}</span>
+          </Link>
+        ))}
+      </div>
     </nav>
   );
 }

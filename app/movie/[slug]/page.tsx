@@ -2,11 +2,13 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getLists, getMovieBySlug, getMovies } from '@/lib/data';
-import { avatarBackground, domain, fmtDate, initials, noRumours, praiseOnly, runtime, statusText } from '@/lib/format';
+import { avatarBackground, bookingUrl, domain, fmtDate, isDate, watchUrl, initials, noRumours, praiseOnly, runtime, statusText } from '@/lib/format';
 import { toCard } from '@/lib/view';
 import { absolute, breadcrumbLd } from '@/lib/site';
 import { movieDescription, movieJsonLd, movieTitle } from '@/lib/seo';
 import { Art } from '@/components/Art';
+import { Icon } from '@/components/Icon';
+import { TiltBox } from '@/components/TiltBox';
 import { Crumbs, Cta, NewsList, SectionHead } from '@/components/Blocks';
 import { Badge, MovieGrid, Pulse, SaveButton } from '@/components/MovieGrid';
 import { Facts, Lifecycle, PeopleLinks } from '@/components/MovieParts';
@@ -54,9 +56,12 @@ export default async function MoviePage({ params }: Props) {
   return (
     <div className="wrap">
       <Crumbs items={crumbs} />
+      <div className="mhero">
+      <div className="bg" aria-hidden="true"><Art title={m.title} showTitle={false} /></div>
+      <div className="shade" aria-hidden="true" />
       <div className="mv">
         <div className="mvp">
-          <Art title={m.title} className="poster" />
+          <TiltBox><Art title={m.title} /></TiltBox>
         </div>
         <div className="mvd">
           <div className="row">
@@ -83,6 +88,25 @@ export default async function MoviePage({ params }: Props) {
             <p className="voted">Live vote split opens when accounts launch.</p>
           </div>
           <p className="syn">{m.synopsis || 'Story details will be added once confirmed.'}</p>
+        </div>
+      </div>
+      </div>
+      <div className="where">
+        <div className="wc glass">
+          <span className="wi"><Icon name="ticket" /></span>
+          <span>
+            <span className="l">In theatres</span>
+            <span className="v">{isDate(m.theatricalDate) ? fmtDate(m.theatricalDate, true) : m.directToOtt ? 'Direct to OTT' : 'Date not announced'}</span>
+            {bookingUrl(m) && <a className="x" href={bookingUrl(m)!} target="_blank" rel="noopener">Book on BookMyShow</a>}
+          </span>
+        </div>
+        <div className="wc glass">
+          <span className="wi"><Icon name="tv" /></span>
+          <span>
+            <span className="l">On OTT</span>
+            <span className="v">{m.ottPlatform && m.ottDate ? `${m.ottPlatform} · ${fmtDate(m.ottDate, true)}` : m.ottPlatform ? m.ottPlatform : 'Not announced'}</span>
+            {watchUrl(m) && <a className="x" href={watchUrl(m)!} target="_blank" rel="noopener">Watch on {m.ottPlatform}</a>}
+          </span>
         </div>
       </div>
       <div className="lay">

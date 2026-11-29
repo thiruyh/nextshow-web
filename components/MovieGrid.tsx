@@ -1,10 +1,12 @@
 'use client';
 
 import Link from 'next/link';
+import { useState } from 'react';
 import type { CardData } from '@/lib/view';
 import { Art } from './Art';
 import { Icon } from './Icon';
 import { useSite } from './Providers';
+import { useTilt } from './Tilt';
 
 export function Badge({ stage, platform }: { stage: CardData['stage']; platform: string }) {
   if (stage === 'on_ott') return <span className="bdg live"><i />{platform}</span>;
@@ -42,13 +44,17 @@ export function Pulse({ id, released, big = false }: { id: string; released: boo
 
 export function MovieCard({ m }: { m: CardData }) {
   const href = `/movie/${m.slug}`;
+  const tilt = useTilt<HTMLElement>();
   return (
-    <article className="card">
+    <article className="card tilt" {...tilt}>
+      <span className="shine" aria-hidden="true" />
       <div className="pw">
         <Link className="poster" href={href} scroll={false} aria-label={`${m.title}: quick view`}>
           <Art title={m.title} />
         </Link>
-        <Badge stage={m.stage} platform={m.platform} />
+        <div className="badges">
+          <Badge stage={m.stage} platform={m.platform} />
+        </div>
         <SaveButton id={m.id} title={m.title} stage={m.stage} />
       </div>
       <div className="cb">
@@ -56,7 +62,17 @@ export function MovieCard({ m }: { m: CardData }) {
         <h3>
           <Link href={href} scroll={false}>{m.title}</Link>
         </h3>
-        <p className="ml">{m.meta}</p>
+        {(m.genres.length > 0 || m.meta) && (
+          <div className="tags">
+            {(m.genres.length ? m.genres : [m.meta]).map((g) => <span key={g}>{g}</span>)}
+          </div>
+        )}
+        {m.director && (
+          <p className="line"><Icon name="film" /><span>Dir. {m.director}</span></p>
+        )}
+        {m.cast && (
+          <p className="line"><Icon name="user" /><span>{m.cast}</span></p>
+        )}
         <Pulse id={m.id} released={m.stage !== 'upcoming'} />
       </div>
     </article>
@@ -73,12 +89,12 @@ export function matches(m: CardData, f: { pf: string; flag: string; person: stri
 }
 
 /** A card grid that respects the platform strip, the language pill and cast filters. */
-export function MovieGrid({ movies, empty = 'Nothing matches these filters yet.', filterable = true }: { movies: CardData[]; empty?: string; filterable?: boolean }) {
+export function MovieGrid({ movies, empty = 'Nothing matches these filters yet.', filterable = true, rail = false }: { movies: CardData[]; empty?: string; filterable?: boolean; rail?: boolean }) {
   const { filters, lang } = useSite();
   const shown = filterable ? movies.filter((m) => matches(m, filters, lang)) : movies;
   return (
     <>
-      <div className="grid">
+      <div className={rail ? 'grid rail' : 'grid'}>
         {shown.map((m) => (
           <MovieCard key={m.id} m={m} />
         ))}
@@ -96,5 +112,29 @@ export function PersonFilter() {
       Showing films with <b>{filters.person}</b>
       <button type="button" className="pill" onClick={() => setFilters({ person: '' })}>Clear</button>
     </div>
+  );
+}
+
+/** Two rails behind a segmented toggle, as on nextshow.in ("Streaming" or "New in theatres"). */
+export function SegRail({ tabs }: { tabs: { key: string; label: string; movies: CardData[]; more: string }[] }) {
+  const [k, setK] = useState(tabs[0]?.key ?? '');
+  const t = tabs.find((x) => x.key === k) ?? tabs[0];
+  if (!t) return null;
+  return (
+    <section>
+      <div className="sh">
+        <div>
+          <h2>Recently added</h2>
+          <span className="sub">{t.movies.length} films</span>
+        </div>
+        <div className="seg" role="group" aria-label="Show">
+          {tabs.map((x) => (
+            <button key={x.key} type="button" aria-pressed={x.key === t.key} onClick={() => setK(x.key)}>{x.label}</button>
+          ))}
+        </div>
+      </div>
+      <MovieGrid movies={t.movies} rail />
+      <p className="more-l"><Link className="more" href={t.more}>See all <Icon name="arrow" /></Link></p>
+    </section>
   );
 }

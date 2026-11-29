@@ -13,6 +13,9 @@ export interface CardData {
   people: string[];
   status: { kind: StatusKind; text: string };
   meta: string;
+  genres: string[];
+  director: string;
+  cast: string;
 }
 
 export function toCard(m: Movie, today = todayISO()): CardData {
@@ -27,6 +30,9 @@ export function toCard(m: Movie, today = todayISO()): CardData {
     people: [...crewOf(m, 'Director'), ...m.cast.slice(0, 8).map((c) => c.name)].map((n) => n.toLowerCase()),
     status: statusText(m, today),
     meta: metaLine(m),
+    genres: m.genres.slice(0, 3),
+    director: crewOf(m, 'Director').join(', '),
+    cast: m.cast.slice(0, 3).map((c) => c.name).join(', '),
   };
 }
 
