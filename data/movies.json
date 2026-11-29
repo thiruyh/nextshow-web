@@ -1,0 +1,1532 @@
+{
+ "asOf": "2026-11-29",
+ "movies": [
+  {
+   "id": "NS-M00001",
+   "slug": "scene-2026",
+   "title": "Scene",
+   "aka": [],
+   "year": 2026,
+   "originalLanguage": "Tamil",
+   "dubbed": false,
+   "stage": "in_theatres",
+   "theatricalDate": "2026-11-06",
+   "directToOtt": false,
+   "ottDate": null,
+   "ottPlatform": null,
+   "ottUrl": null,
+   "bookingUrl": null,
+   "audio": [
+    "Tamil"
+   ],
+   "subtitles": [],
+   "certificate": "U/A",
+   "runtimeMin": 149,
+   "genres": [
+    "Action comedy",
+    "Crime thriller"
+   ],
+   "tagline": null,
+   "synopsis": "Scene is a stylish crime-comedy caper that marks Jithu Madhavan's first Tamil film after his Malayalam hits Romancham and Aavesham, and Suriya's return to a police role in an offbeat, quirky register. Suriya plays Inbaraj, a Deputy Superintendent of Police in the Chennai Crime Branch who has grown weary and detached from his job. That changes when a colleague begins to question whether a case Inbaraj closed years earlier, the hunt for a so-called perfume killer, was ever truly solved. With the accused already behind bars, a fresh run of murders that follow a strikingly similar pattern forces Inbaraj to reopen his own investigation and confront his past work. At the centre of the new puzzle is Eswaran, a mysterious and playful figure played by Naslen in his Tamil debut, whose link to the old case drives the cat-and-mouse game. Nazriya Nazim, returning to Tamil cinema after twelve years, plays Maya and gets her own action set piece, while Lal brings comic timing as the head of the crime branch unit. Blending investigation with humour, colourful characters and Sushin Shyam's energetic score, the film explores burnout, second chances and the idea that a closed file is not always the full truth.",
+   "production": [
+    "2D Entertainment",
+    "Zhagaram Studios"
+   ],
+   "crew": {
+    "Director": [
+     "Jithu Madhavan"
+    ],
+    "Writer": [
+     "Jithu Madhavan"
+    ],
+    "Producer": [
+     "Suriya",
+     "Jyothika",
+     "Jaishree Damodaran",
+     "Jyotika"
+    ],
+    "Music": [
+     "Sushin Shyam"
+    ],
+    "Cinematography": [
+     "Vineeth Augustian"
+    ],
+    "Editor": [
+     "Ajmal Sabu"
+    ]
+   },
+   "cast": [
+    {
+     "name": "Suriya",
+     "character": "DSP Inbaraj"
+    },
+    {
+     "name": "Naslen",
+     "character": "Eswaran"
+    },
+    {
+     "name": "Nazriya Nazim",
+     "character": "Maya"
+    },
+    {
+     "name": "Anandaraj",
+     "character": "Inbaraj's father"
+    },
+    {
+     "name": "Lal",
+     "character": "Crime branch chief"
+    },
+    {
+     "name": "John Vijay",
+     "character": ""
+    },
+    {
+     "name": "Rajpriyan",
+     "character": "Inspector"
+    },
+    {
+     "name": "Suresh Mathiyalagan",
+     "character": "Inspector"
+    },
+    {
+     "name": "Tovino Thomas",
+     "character": "Extended cameo"
+    },
+    {
+     "name": "Jyothika",
+     "character": "Cameo"
+    }
+   ],
+   "songs": [
+    {
+     "title": "Aeroplane",
+     "singers": "Gana Bala",
+     "lyricist": ""
+    }
+   ],
+   "trailerYoutubeId": null,
+   "criticsPraise": "Critics praised Suriya's relaxed, likeable turn as Inbaraj, Naslen's entertaining villain, Sushin Shyam's music and Vineeth Augustian's cinematography, along with the film's offbeat humour.",
+   "highlights": [
+    "Suriya's third film of 2026 to cross Rs 150 crore worldwide, completing a hat-trick of hits",
+    "Crossed Rs 250 crore worldwide per Sacnilk; reported as Suriya's career-best overseas collection",
+    "Jithu Madhavan's Tamil debut, Naslen's Tamil debut and Nazriya Nazim's Tamil return after 12 years"
+   ],
+   "boxOffice": [
+    {
+     "territory": "Tamil version",
+     "kind": "net",
+     "crore": 122.28,
+     "as_of": "2026-11-27"
+    },
+    {
+     "territory": "India",
+     "kind": "net",
+     "crore": 153.12,
+     "as_of": "2026-11-27"
+    },
+    {
+     "territory": "Worldwide",
+     "kind": "gross",
+     "crore": 267.38,
+     "as_of": "2026-11-27"
+    }
+   ],
+   "sources": [
+    "https://www.sacnilk.com/latest-boxoffice-collection/tamil-movies-2026",
+    "https://www.esquireindia.co.in/entertainment/what-to-stream/scene-ott-release-date-when-and-where-to-watch-suriya-nazriya-and-naslen-tamil-film-online-netflix",
+    "https://www.sacnilk.com/news/scene-ott-release-date-suriyas-film-set-for-netflix-debut-as-four-week-theatrical-window-sparks-discussion",
+    "https://www.onmanorama.com/entertainment/entertainment-news/2026/09/10/suriya-new-movie-titled-scene-naslen-jithu-madhavan.html",
+    "https://www.sacnilk.com/news/scene-trailer-out-as-suriya-eyes-800-crore-worldwide-in-2026-after-513-crore-box-office-comeback",
+    "https://www.khaleejtimes.com/entertainment/scene-suriya-naslen-nazriya-jithu-madhavan",
+    "https://www.dtnext.in/entertainment/cinema/suriyas-scene-gets-ua-certificate-ahead-of-november-6-release",
+    "https://www.gulte.com/moviereviews/440229/scene-movie-review",
+    "https://telanganatoday.com/suriyas-next-scene-to-release-worldwide-on-november-6",
+    "https://www.filmibeat.com/tamil/news/2026/scene-box-office-collection-day-7-suriya-film-200-cr-worldwide-india-net-nears-112-cr-week-1-537861.html",
+    "https://www.sacnilk.com/news/scene-crosses-250-crore-worldwide-as-suriyas-three-films-gross-over-770-crore-in-2026",
+    "https://www.hollywoodreporterindia.com/features/insight/scene-box-office-the-suriya-nazriya-starrer-grosses-150-crore-worldwide"
+   ],
+   "postCredit": null,
+   "familyFriendly": null,
+   "expectedOttWindowDays": null,
+   "tvChannel": null,
+   "tvPremiereDate": null,
+   "factCheck": "Verified, details pending"
+  },
+  {
+   "id": "NS-M00002",
+   "slug": "o-m-operation-mole-2026",
+   "title": "O.M Operation Mole",
+   "aka": [
+    "Earlier title: OM Chapter 1: Udhiram - The Blood Wood",
+    "Earlier title: OM Chapter 1: Udhiram - The Blood Wood"
+   ],
+   "year": 2026,
+   "originalLanguage": "Tamil",
+   "dubbed": false,
+   "stage": "in_theatres",
+   "theatricalDate": "2026-11-20",
+   "directToOtt": false,
+   "ottDate": null,
+   "ottPlatform": null,
+   "ottUrl": null,
+   "bookingUrl": null,
+   "audio": [
+    "Tamil"
+   ],
+   "subtitles": [],
+   "certificate": "U/A 16+",
+   "runtimeMin": 178,
+   "genres": [
+    "Action",
+    "Thriller",
+    "Spy"
+   ],
+   "tagline": null,
+   "synopsis": "O.M Operation Mole is a large-scale action thriller from Amaran director Rajkumar Periasamy, inspired by real events around the illegal red sandalwood trade in the forests that straddle Andhra Pradesh and Tamil Nadu. Dhanush plays an undercover operative from Tamil Nadu's organised crime intelligence unit who slips into the smuggling network disguised as a woodcutter, living a double life while he gathers evidence from the inside. Sai Pallavi plays Nithya Reddy, an IPS officer who leads Andhra Pradesh's special task force and runs the secret operation that gives the film its name. Mammootty plays Siya, also known as Burma Karthikeyan, an enigmatic and powerful figure who appears to sit near the top of the racket, setting up a tense three-way game between an infiltrator, a determined officer and a formidable adversary. Sreeleela plays the hero's wife Roja, Indrans his father, and Naseeruddin Shah lends his voice and a brief presence to the story. The film explores loyalty, identity and the human cost of an operation in which the line between hunter and hunted keeps shifting, set against dense forests and a soundtrack by Sai Abhyankkar. Originally announced as OM Chapter 1: Udhiram - The Blood Wood, it is planned as the first part of a larger story.",
+   "production": [
+    "Wunderbar Films",
+    "RTake Studios"
+   ],
+   "crew": {
+    "Director": [
+     "Rajkumar Periasamy"
+    ],
+    "Writer": [
+     "Rajkumar Periasamy"
+    ],
+    "Producer": [
+     "Dhanush",
+     "Shraddha Agrawal",
+     "Azmat Jagmag"
+    ],
+    "Music": [
+     "Sai Abhyankkar"
+    ],
+    "Cinematography": [
+     "Ezhil Arasu K"
+    ],
+    "Editor": [
+     "R. Kalaivanan"
+    ]
+   },
+   "cast": [
+    {
+     "name": "Dhanush",
+     "character": "Pazhanivel / Thiru (undercover operative)"
+    },
+    {
+     "name": "Mammootty",
+     "character": "Siya / Burma Karthikeyan"
+    },
+    {
+     "name": "Sai Pallavi",
+     "character": "Nithya Reddy IPS"
+    },
+    {
+     "name": "Sreeleela",
+     "character": "Roja"
+    },
+    {
+     "name": "Naseeruddin Shah",
+     "character": "Abdul Hameed"
+    },
+    {
+     "name": "Renu Desai",
+     "character": ""
+    },
+    {
+     "name": "Indrans",
+     "character": "Hero's father"
+    },
+    {
+     "name": "Sanjay Swaroop",
+     "character": "Krishnaiah"
+    },
+    {
+     "name": "Arundathi Nag",
+     "character": ""
+    },
+    {
+     "name": "Dheena",
+     "character": ""
+    }
+   ],
+   "songs": [
+    {
+     "title": "Alaakaa Loova",
+     "singers": "",
+     "lyricist": ""
+    }
+   ],
+   "trailerYoutubeId": null,
+   "criticsPraise": "Early responses praised the film's scale, the face-off between Dhanush, Mammootty and Sai Pallavi, and Sai Abhyankkar's music; full critic reviews were limited in the sources checked.",
+   "highlights": [
+    "Dhanush's first collaboration with Mammootty, with Sai Pallavi reuniting with Rajkumar Periasamy after Amaran",
+    "Day 1 advance sales crossed Rs 7 crore gross, reported as a Dhanush advance-booking record (Sacnilk)",
+    "Opened at Rs 18.10 crore India net, crossing Rs 100 crore worldwide in its first week",
+    "Approved for 6 AM special shows in Tamil Nadu"
+   ],
+   "boxOffice": [
+    {
+     "territory": "Tamil version",
+     "kind": "net",
+     "crore": 50.94,
+     "as_of": "2026-11-27"
+    },
+    {
+     "territory": "India",
+     "kind": "net",
+     "crore": 71.5,
+     "as_of": "2026-11-27"
+    },
+    {
+     "territory": "Worldwide",
+     "kind": "gross",
+     "crore": 111.1,
+     "as_of": "2026-11-27"
+    }
+   ],
+   "sources": [
+    "https://www.sacnilk.com/latest-boxoffice-collection/tamil-movies-2026",
+    "https://www.filmibeat.com/tamil/movies/om-operation-mole/cast-crew.html",
+    "https://www.filmibeat.com/tamil/movies/om-operation-mole/story.html",
+    "https://www.sacnilk.com/news/OM_Chapter_1_Udhiram_2026_Box_Office_Collection_Day_Wise_Worldwide",
+    "https://www.outlookindia.com/art-entertainment/dhanushs-om-gets-ua-6-am-tamil-nadu-shows-actor-thanks-cm-vijay",
+    "https://www.hollywoodreporterindia.com/features/insight/om-trailer-dhanush-sai-pallavi-and-mammooty-are-set-to-face-off-in-this-smuggling-drama",
+    "https://www.newsbytesapp.com/news/entertainment/dhanush-film-retitled-om-operation-mole-reportedly-over-censor-issues/tldr",
+    "https://www.dtnext.in/entertainment/cinema/dhanush-mammootty-starrer-om-locks-november-20-release",
+    "https://www.outlookindia.com/art-entertainment/south-cinema/dhanush-mammootty-om-new-release-date",
+    "https://www.khaleejtimes.com/entertainment/om-trailer-sai-pallavi-mammootty-face-off-as-dhanush-goes-undercover",
+    "https://www.filmibeat.com/tamil/news/2026/om-early-review-dhanush-mammootty-sai-pallavi-film-gets-positive-early-response-538583.html",
+    "https://www.koimoi.com/box-office/om-box-office-day-1-dhanush-starrer-eyes-a-spot-among-kollywoods-top-5-openers-of-2026-in-india/"
+   ],
+   "postCredit": null,
+   "familyFriendly": null,
+   "expectedOttWindowDays": null,
+   "tvChannel": null,
+   "tvPremiereDate": null,
+   "factCheck": "Verified, details pending"
+  },
+  {
+   "id": "NS-M00003",
+   "slug": "ramayana-2026",
+   "title": "Ramayana",
+   "aka": [
+    "Official title: Ramayana: Rise of a Legend",
+    "Working title: Ramayana: Part 1 / Ramayana: Part One",
+    "Official title: Ramayana: Rise of a Legend",
+    "Working title: Ramayana: Part 1 / Ramayana: Part One"
+   ],
+   "year": 2026,
+   "originalLanguage": "Hindi",
+   "dubbed": true,
+   "stage": "in_theatres",
+   "theatricalDate": "2026-11-05",
+   "directToOtt": false,
+   "ottDate": null,
+   "ottPlatform": null,
+   "ottUrl": null,
+   "bookingUrl": null,
+   "audio": [
+    "Hindi",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam",
+    "English"
+   ],
+   "subtitles": [],
+   "certificate": "U",
+   "runtimeMin": 195,
+   "genres": [
+    "Mythology",
+    "Epic",
+    "Action",
+    "Drama"
+   ],
+   "tagline": "Mankind's greatest story comes to life",
+   "synopsis": "Ramayana: Part One, released as Ramayana: Rise of a Legend, is the first chapter of director Nitesh Tiwari's two-part adaptation of Valmiki's epic, produced by Namit Malhotra with Yash as co-producer. The film opens by tracing the origins of Ravana and his rise to power, including how he comes to rule Lanka, before shifting to Ayodhya. There, Prince Rama, played by Ranbir Kapoor, is sent into exile on the eve of his coronation. He leaves with Sita (Sai Pallavi) and his devoted brother Lakshmana (Ravie Dubey), while the people of the kingdom stay loyal to him. In the forest, an encounter with Ravana's sister Surpanakha sets in motion events that bring the exiled prince into conflict with the mighty king of Lanka, played by Yash. Tiwari tells the epic in a human, emotionally grounded way, with themes of duty, choice, karma and loyalty, while presenting it on a large international scale. Visual effects are by Oscar-winning studio DNEG, and the score is by A. R. Rahman and Hans Zimmer. The ensemble includes Sunny Deol as Hanuman, Arun Govil as Dasharatha, Lara Dutta as Kaikeyi and Kajal Aggarwal as Mandodari. The film released in Hindi, Tamil, Telugu, Kannada, Malayalam and English, including IMAX.",
+   "production": [
+    "Prime Focus Studios",
+    "DNEG",
+    "Monster Mind Creations"
+   ],
+   "crew": {
+    "Director": [
+     "Nitesh Tiwari"
+    ],
+    "Writer": [
+     "Shridhar Raghavan (adaptation)"
+    ],
+    "Producer": [
+     "Namit Malhotra",
+     "Yash (co-producer)",
+     "Yash"
+    ],
+    "Music": [
+     "A. R. Rahman",
+     "Hans Zimmer"
+    ],
+    "Music Director": [
+     "A R Rahman"
+    ],
+    "Cinematographer": [
+     "Pankaj Kumar"
+    ],
+    "Editor": [
+     "William Hoy"
+    ]
+   },
+   "cast": [
+    {
+     "name": "Ranbir Kapoor",
+     "character": "Rama"
+    },
+    {
+     "name": "Sai Pallavi",
+     "character": "Sita"
+    },
+    {
+     "name": "Yash",
+     "character": "Ravana"
+    },
+    {
+     "name": "Ravie Dubey",
+     "character": "Lakshmana"
+    },
+    {
+     "name": "Sunny Deol",
+     "character": "Hanuman"
+    },
+    {
+     "name": "Arun Govil",
+     "character": "Dasharatha"
+    },
+    {
+     "name": "Lara Dutta",
+     "character": "Kaikeyi"
+    },
+    {
+     "name": "Rakul Preet Singh",
+     "character": "Surpanakha"
+    },
+    {
+     "name": "Kajal Aggarwal",
+     "character": "Mandodari"
+    },
+    {
+     "name": "Sheeba Chaddha",
+     "character": "Manthara"
+    },
+    {
+     "name": "Vivek Oberoi",
+     "character": "Vidyutjihva"
+    },
+    {
+     "name": "Indira Krishnan",
+     "character": "Kaushalya"
+    }
+   ],
+   "songs": [],
+   "trailerYoutubeId": null,
+   "criticsPraise": null,
+   "highlights": [
+    "Crossed ₹1,000 crore worldwide in eight days, the 11th Indian film to do so",
+    "Biggest Monday ever for an Indian film (₹107.50 crore)",
+    "Overtook RRR and KGF: Chapter 2 worldwide within 11 days",
+    "Score by A. R. Rahman and Hans Zimmer; VFX by DNEG; IMAX release"
+   ],
+   "boxOffice": [
+    {
+     "territory": "Tamil version",
+     "kind": "net",
+     "crore": 50.65,
+     "as_of": "2026-11-27"
+    }
+   ],
+   "sources": [
+    "https://www.sacnilk.com/latest-boxoffice-collection/tamil-movies-2026",
+    "https://www.filmibeat.com/bollywood/movies/ramayana/cast-crew.html",
+    "https://www.esquireindia.co.in/entertainment/at-the-movies/ramayana-part-1-release-date-cast-runtime-budget-advance-box-office-collection-ranbir-kapoor-sai-pallavi-yash-director-nitesh-tiwari-november-5",
+    "https://www.outlookindia.com/art-entertainment/ranbir-kapoor-yashs-ramayana-part-1-is-officially-titled-as-ramayana-rise-of-a-legend-makers-reaffirm-global-release-date",
+    "https://www.khaleejtimes.com/entertainment/ramayana-part-1-review-ranbir-kapoor-yash-sai-pallavi",
+    "https://gulfnews.com/entertainment/ramayana-box-office-ranbir-kapoor-and-yashs-film-roars-past-rs-8-billion-worldwide-1.500743270",
+    "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_16",
+    "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-ranbir-kapoor-yash-epic-storms-past-rs1384-cr-worldwide-overtakes-rrr-and-kgf-chapter-2-567542-2026-11-16",
+    "https://www.hollywoodreporterindia.com/amp/story/features/insight/ramayana-part-one-ranbir-kapoor-yashs-epic-to-arrive-on-jiohotstar-as-pay-per-view-after-theatrical-run",
+    "https://www.outlookindia.com/art-entertainment/ranbir-kapoors-ramayana-secures-clean-u-certificate-without-a-single-cut",
+    "https://www.sacnilk.com/news/ramayana-runtime-revealed-ranbir-kapoors-epic-runs-3-hours-15-minutes-u-certificate-granted",
+    "https://www.oneindia.com/entertainment/ramayana-runtime-revealed-ranbir-kapoors-film-gets-u-certificate-without-a-single-cut-8246171.html"
+   ],
+   "postCredit": null,
+   "familyFriendly": null,
+   "expectedOttWindowDays": null,
+   "tvChannel": null,
+   "tvPremiereDate": null,
+   "factCheck": "Verified"
+  },
+  {
+   "id": "NS-M00005",
+   "slug": "jailer-2-2026",
+   "title": "Jailer 2",
+   "aka": [],
+   "year": 2026,
+   "originalLanguage": "Tamil",
+   "dubbed": false,
+   "stage": "on_ott",
+   "theatricalDate": "2026-10-15",
+   "directToOtt": false,
+   "ottDate": "2026-11-12",
+   "ottPlatform": "Prime Video",
+   "ottUrl": null,
+   "bookingUrl": null,
+   "audio": [
+    "Tamil",
+    "Telugu",
+    "Hindi",
+    "Malayalam",
+    "Kannada"
+   ],
+   "subtitles": [],
+   "certificate": "U/A 16+",
+   "runtimeMin": 165,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Thriller"
+   ],
+   "tagline": null,
+   "synopsis": "Jailer 2 is a Tamil action comedy written and directed by Nelson Dilipkumar and the sequel to the 2023 blockbuster Jailer. Rajinikanth returns as 'Tiger' Muthuvel Pandian, the retired jailer whose calm family-man exterior hides a formidable past. This time the stakes are bigger: Muthuvel works his way up through a powerful network that smuggles priceless temple sculptures out of South India, scheming against the people who sit at the very top of it. Ramya Krishnan, Mirnaa, Yogi Babu and the Pandian family return, while S. J. Suryah, Mithun Chakraborty and Vidya Balan lead a new set of adversaries, the Kalpak family. In Nelson's trademark style, the film mixes deadpan dark humour and quirky side characters with large-scale mass moments, and it brings back the star-cameo flavour of the first film with appearances by Mohanlal, Shiva Rajkumar, Jackie Shroff and Hrithik Roshan. Anirudh Ravichander's score and Vijay Kartik Kannan's cinematography give the sequel a grand, festival-sized scale. Released for the Dussehra/Navaratri holiday in 2026, it became the highest-grossing Tamil film ever.",
+   "production": [
+    "Sun Pictures"
+   ],
+   "crew": {
+    "Director": [
+     "Nelson Dilipkumar"
+    ],
+    "Writer": [
+     "Nelson Dilipkumar"
+    ],
+    "Producer": [
+     "Kalanithi Maran",
+     "Kalanidhi Maran"
+    ],
+    "Music": [
+     "Anirudh Ravichander"
+    ],
+    "Cinematography": [
+     "Vijay Kartik Kannan"
+    ],
+    "Editor": [
+     "R. Nirmal"
+    ]
+   },
+   "cast": [
+    {
+     "name": "Rajinikanth",
+     "character": "'Tiger' Muthuvel Pandian"
+    },
+    {
+     "name": "Ramya Krishnan",
+     "character": "Vijaya 'Viji' Pandian"
+    },
+    {
+     "name": "S. J. Suryah",
+     "character": "Bodhi Kalpak"
+    },
+    {
+     "name": "Mithun Chakraborty",
+     "character": "Chakri Kalpak"
+    },
+    {
+     "name": "Vidya Balan",
+     "character": "Kantha Kalpak"
+    },
+    {
+     "name": "Suraj Venjaramoodu",
+     "character": "Dileep"
+    },
+    {
+     "name": "Yogi Babu",
+     "character": "Vimal"
+    },
+    {
+     "name": "Mirnaa",
+     "character": "Swetha Pandian"
+    },
+    {
+     "name": "Rithvik",
+     "character": "Rithvik Pandian"
+    },
+    {
+     "name": "Namo Narayana",
+     "character": "Moorthi"
+    },
+    {
+     "name": "Mohanlal",
+     "character": "Mathew (cameo)"
+    },
+    {
+     "name": "Shiva Rajkumar",
+     "character": "Narasimha (cameo)"
+    }
+   ],
+   "songs": [],
+   "trailerYoutubeId": null,
+   "criticsPraise": null,
+   "highlights": [
+    "First Tamil film to cross Rs 800 crore worldwide, overtaking 2.0 as the highest-grossing Tamil film",
+    "First Tamil film to collect about Rs 75 crore in each of the four South Indian markets (per Sacnilk via Khaleej Times)",
+    "Over Rs 424 crore global opening weekend (Hollywood Reporter India)",
+    "Nandamuri Balakrishna's Tamil debut was announced; Mithun Chakraborty reunites with Rajinikanth 30 years after Bhagya Debata"
+   ],
+   "boxOffice": [],
+   "sources": [
+    "https://skip.movie/tamil/ott/",
+    "https://www.filmibeat.com/top-listing/new-ott-releases-this-week-in-tamil-2026-netflix-aha-prime-video-sunnxt-zee5-jiohotstar-and-sonyliv-5-1080.html",
+    "https://www.91mobiles.com/entertainment/upcoming-tamil-movies",
+    "https://www.wikiwand.com/en/articles/Jailer_2",
+    "https://filmibeat.com/tamil/movies/jailer-2/cast-crew.html",
+    "https://www.esquireindia.co.in/entertainment/at-the-movies/jailer-2-release-date-cast-runtime-story-and-everything-to-know",
+    "https://www.filmibeat.com/tamil/news/2026/jailer-2-now-streaming-on-ott-where-to-watch-rajinikanth-film-online-check-languages-available-537767.html",
+    "https://www.khaleejtimes.com/entertainment/jailer-2-first-tamil-film-to-collect-rs-8-billion-global-box-office",
+    "https://www.khaleejtimes.com/entertainment/jailer-2-ott-release-november-12-rajinikanth",
+    "https://www.oneindia.com/entertainment/rajinikanth-s-jailer-2-to-stream-in-five-languages-on-prime-video-from-next-week-8251831.html",
+    "https://www.theweek.in/news/entertainment/2026/11/06/jailer-2-prime-video-release-date.amp.html",
+    "https://www.koimoi.com/box-office/jailer-2-worldwide-box-office-day-37-beats-chhaava-to-achieve-its-final-global-milestone/"
+   ],
+   "postCredit": null,
+   "familyFriendly": null,
+   "expectedOttWindowDays": null,
+   "tvChannel": null,
+   "tvPremiereDate": null,
+   "factCheck": "Verified, details pending"
+  },
+  {
+   "id": "NS-M00007",
+   "slug": "haiku-2026",
+   "title": "Haiku",
+   "aka": [],
+   "year": 2026,
+   "originalLanguage": "Tamil",
+   "dubbed": false,
+   "stage": "on_ott",
+   "theatricalDate": "2026-10-23",
+   "directToOtt": false,
+   "ottDate": "2026-11-20",
+   "ottPlatform": "Netflix",
+   "ottUrl": null,
+   "bookingUrl": null,
+   "audio": [
+    "Tamil",
+    "Telugu",
+    "Malayalam",
+    "Kannada",
+    "Hindi"
+   ],
+   "subtitles": [],
+   "certificate": "U/A",
+   "runtimeMin": 143,
+   "genres": [
+    "Romance",
+    "Drama"
+   ],
+   "tagline": null,
+   "synopsis": "Haiku is a Tamil romantic drama written and directed by Yuvaraj Chinnasamy and produced by Dr. D. Arulanandhu and Mathewo Arulanandhu under Vision Cinema House, the team behind the hit romance Joe. Aegan plays Mano (Manohar), and the film follows him across two very different phases of his life, from a carefree college boy to a mature family man. In his college years, Mano's insecure and possessive nature affects his first relationship with Pavalakodi. Years later he meets Nivetha, a woman who is quietly healing from a difficult relationship of her own, and the two grow close as they learn to trust again, even as Mano's past begins to resurface. Sridevi Apalla and Femina George play the women in his life, with Mime Gopi, Adhirchi Arun, Subramaniya Sethu, Adhiyaman and Indhumathi Manigandan in supporting roles. Blending youthful romance and humour with a deeper look at possessiveness, emotional growth and second chances, the film was described by Aegan as a feel-good story for audiences of all ages. Netflix acquired its streaming rights even before filming began.",
+   "production": [
+    "Vision Cinema House"
+   ],
+   "crew": {
+    "Director": [
+     "Yuvaraj Chinnasamy"
+    ],
+    "Writer": [
+     "Yuvaraj Chinnasamy (story)",
+     "Hariharan Ram (additional screenplay)"
+    ],
+    "Producer": [
+     "Dr. D. Arulanandhu",
+     "Mathewo Arulanandhu",
+     "D. Arulanandhu"
+    ],
+    "Music": [
+     "Siddhu Kumar"
+    ],
+    "Cinematography": [
+     "Priyesh Gurusamy"
+    ],
+    "Editor": [
+     "Sakthi Praneesh P",
+     "Sakthi Pranesh"
+    ],
+    "Music Director": [
+     "Vijay Bulganin"
+    ]
+   },
+   "cast": [
+    {
+     "name": "Aegan",
+     "character": "Mano (Manohar)"
+    },
+    {
+     "name": "Sridevi Apalla",
+     "character": ""
+    },
+    {
+     "name": "Femina George",
+     "character": ""
+    },
+    {
+     "name": "Mime Gopi",
+     "character": ""
+    },
+    {
+     "name": "Adhirchi Arun",
+     "character": ""
+    },
+    {
+     "name": "Subramaniya Sethu",
+     "character": ""
+    },
+    {
+     "name": "Adhiyaman",
+     "character": ""
+    },
+    {
+     "name": "Indhumathi Manigandan",
+     "character": ""
+    }
+   ],
+   "songs": [],
+   "trailerYoutubeId": null,
+   "criticsPraise": null,
+   "highlights": [
+    "Netflix acquired the OTT rights before the shoot began",
+    "From Vision Cinema House, producers of the romantic hit Joe",
+    "Teaser released by actor Harish Kalyan",
+    "Aegan plays two phases of one man's life, college student and family man"
+   ],
+   "boxOffice": [],
+   "sources": [
+    "https://skip.movie/tamil/ott/",
+    "https://www.filmibeat.com/top-listing/new-ott-releases-this-week-in-tamil-2026-netflix-aha-prime-video-sunnxt-zee5-jiohotstar-and-sonyliv-5-1080.html",
+    "https://www.filmibeat.com/tamil/movies/haiku-2026/cast-crew.html",
+    "https://www.sakshipost.com/news/entertainment/aegans-haiku-begins-shoot-femina-george-sridevi-apalla-netflix-acquires-ott",
+    "https://www.newsbytesapp.com/news/entertainment/haiku-starring-aegan-and-apalla-lands-on-netflix-november-20/tldr",
+    "https://www.outlookindia.com/art-entertainment/south-cinema/south-indian-ott-releases-this-week-418-haiku-anbil-avan-and-more-2",
+    "https://www.thehansindia.com/cinema/aegan-haiku-gave-me-the-opportunity-to-explore-two-different-phases-of-a-mans-life-1134622",
+    "https://indiaglitz.com/haiku-gets-early-netflix-backing-as-shoot-begins",
+    "https://www.lokmattimes.com/entertainment/sridevi-apalla-starrer-haikus-shooting-begins-in-idukki/amp",
+    "https://www.newkerala.com/news/a/harish-kalyan-releases-aegan-sridevi-starrer-haikus-teaser-555.htm",
+    "https://www.dtnext.in/entertainment/cinema/teaser-of-aegans-haiku-out-promises-intriguing-romantic-drama"
+   ],
+   "postCredit": null,
+   "familyFriendly": null,
+   "expectedOttWindowDays": null,
+   "tvChannel": null,
+   "tvPremiereDate": null,
+   "factCheck": "Verified, details pending"
+  },
+  {
+   "id": "NS-M00009",
+   "slug": "meesaya-murukku-2-2026",
+   "title": "Meesaya Murukku 2",
+   "aka": [],
+   "year": 2026,
+   "originalLanguage": "Tamil",
+   "dubbed": false,
+   "stage": "on_ott",
+   "theatricalDate": "2026-09-25",
+   "directToOtt": false,
+   "ottDate": "2026-11-06",
+   "ottPlatform": "SonyLIV",
+   "ottUrl": null,
+   "bookingUrl": null,
+   "audio": [
+    "Tamil",
+    "Telugu",
+    "Malayalam",
+    "Kannada",
+    "Hindi"
+   ],
+   "subtitles": [],
+   "certificate": "U/A",
+   "runtimeMin": 139,
+   "genres": [
+    "Musical",
+    "Drama",
+    "Comedy"
+   ],
+   "tagline": null,
+   "synopsis": "Meesaya Murukku 2 is Hiphop Tamizha Adhi's musical drama follow-up to his 2017 directorial debut Meesaya Murukku, with Adhi again directing, starring and composing the music. Moving the story to Royapuram and North Chennai, the film follows a family of gaana musicians across three generations whose talent keeps running into the same closed doors. In the present day, Adhi plays Jeeva, a young musician determined to make it big with his father, played by Baba Bhaskar, firmly behind him. The film also travels back to the story of Das, a gaana singer and community figure who once waited outside a recording studio after an invitation from a music label, and to a 1997 storyline built around Tiger Shiva, also played by Adhi, which leads into a rousing action set piece. Chaithra J Achar plays Lakshmi and Ketika Sharma plays Laila, with Yogi Babu, Harshath Khan and Ramya Ranganathan adding humour and support. At its heart the film argues that talent needs access, training and exposure, celebrates North Chennai's gaana culture beyond familiar stereotypes, and looks at how social media can lift overlooked artists, while touching on cancel culture and online bullying. A title card voiced by the late actor Vivek is a nod to the first film.",
+   "production": [
+    "Avni Movies",
+    "Benzz Media"
+   ],
+   "crew": {
+    "Director": [
+     "Hiphop Tamizha Adhi"
+    ],
+    "Writer": [
+     "Hiphop Tamizha Adhi"
+    ],
+    "Producer": [
+     "Khushbu Sundar",
+     "ACS Arun Kumar"
+    ],
+    "Music": [
+     "Hiphop Tamizha Adhi"
+    ],
+    "Cinematography": [
+     "Balaji Subramanyam"
+    ],
+    "Editor": [
+     "Fenny Oliver",
+     "R. Thirumalai Rajan"
+    ]
+   },
+   "cast": [
+    {
+     "name": "Hiphop Tamizha Adhi",
+     "character": "Jeeva / Tiger Shiva"
+    },
+    {
+     "name": "Ketika Sharma",
+     "character": "Laila"
+    },
+    {
+     "name": "Chaithra J Achar",
+     "character": "Lakshmi"
+    },
+    {
+     "name": "Ramya Ranganathan",
+     "character": ""
+    },
+    {
+     "name": "Nassar",
+     "character": ""
+    },
+    {
+     "name": "Karunas",
+     "character": "Das (present day)"
+    },
+    {
+     "name": "Baba Bhaskar",
+     "character": "Jeeva's father"
+    },
+    {
+     "name": "Harshath Khan",
+     "character": "Jeeva's friend"
+    },
+    {
+     "name": "Yogi Babu",
+     "character": ""
+    },
+    {
+     "name": "Vijay Varadharajan",
+     "character": ""
+    }
+   ],
+   "songs": [
+    {
+     "title": "Aura 10/10",
+     "singers": "",
+     "lyricist": ""
+    }
+   ],
+   "trailerYoutubeId": null,
+   "criticsPraise": "Critics appreciated the film's central idea that talent needs access and exposure, its generational structure, its portrayal of North Chennai's gaana culture and Yogi Babu's humour. Reviews also noted preachy stretches and a slower second half (DT Next).",
+   "highlights": [
+    "Closed with about Rs 49 crore worldwide on a reported Rs 20 crore budget, a 78% ROI and 'Plus' verdict (Koimoi)",
+    "Sequel to Adhi's 2017 directorial debut, announced by Adhi at a Malaysia concert",
+    "Streams in five languages on SonyLIV",
+    "Adhi directs, stars, composes and writes lyrics"
+   ],
+   "boxOffice": [],
+   "sources": [
+    "https://skip.movie/tamil/ott/",
+    "https://ottasia.com/blog/ott-releases-india-november-2026?country=US",
+    "https://www.filmibeat.com/top-listing/new-ott-releases-this-week-in-tamil-2026-netflix-aha-prime-video-sunnxt-zee5-jiohotstar-and-sonyliv-5-1080.html",
+    "https://www.filmibeat.com/tamil/movies/meesaya-murukku-2/cast-crew.html",
+    "https://www.filmibeat.com/tamil/movies/meesaya-murukku-2/story.html",
+    "https://www.filmibeat.com/tamil/news/2026/meesaya-murukku-2-ott-release-date-platform-when-where-to-watch-hiphop-tamizhas-film-online-537115.html",
+    "https://www.newsbytesapp.com/news/entertainment/reportedly-meesaya-murukku-2-starts-streaming-on-sonyliv-october-23/tldr",
+    "https://www.dtnext.in/entertainment/cinema/meesaya-murukku-2-aadhi-takes-on-gatekeepers",
+    "https://www.koimoi.com/box-office/meesaya-murukku-2-box-office-closing-collection-hiphop-tamizha-film-wraps-with-78-roi/",
+    "https://www.sacnilk.com/movie/Meesaya_Murukku_2_2026",
+    "https://www.dtnext.in/entertainment/cinema/meesaya-murukku-2-set-for-september-25-release",
+    "https://www.esquireindia.co.in/entertainment/what-to-stream/new-friday-south-indian-ott-releases-november-6-2026-im-game-meesaya-murukku-2-to-nooru-kodi-vaanavil-on-jiohotstar-sonyliv"
+   ],
+   "postCredit": null,
+   "familyFriendly": null,
+   "expectedOttWindowDays": null,
+   "tvChannel": null,
+   "tvPremiereDate": null,
+   "factCheck": "Verified, details pending"
+  },
+  {
+   "id": "NS-M00010",
+   "slug": "nooru-kodi-vaanavil-2026",
+   "title": "Nooru Kodi Vaanavil",
+   "aka": [],
+   "year": 2026,
+   "originalLanguage": "Tamil",
+   "dubbed": false,
+   "stage": "on_ott",
+   "theatricalDate": null,
+   "directToOtt": true,
+   "ottDate": "2026-11-06",
+   "ottPlatform": "ZEE5",
+   "ottUrl": null,
+   "bookingUrl": null,
+   "audio": [
+    "Tamil"
+   ],
+   "subtitles": [],
+   "certificate": null,
+   "runtimeMin": 120,
+   "genres": [
+    "Romance",
+    "Drama"
+   ],
+   "tagline": null,
+   "synopsis": "Nooru Kodi Vaanavil is a romantic drama written and directed by Sasi, the filmmaker behind Poo and Pichaikkaran, starring Harish Kalyan and Siddhi Idnani. Shot from 2019 and long awaited, the film premiered directly on ZEE5 ahead of Deepavali 2026. Harish Kalyan plays Vinoth, a television producer who, after missing out on a promotion, is sent to Goa to run a local channel and launch a new show. While searching for the right face to front it, he meets Fenny, played by Siddhi Idnani, an aspiring host who takes up the job to support her boyfriend Richie, who lies in a coma and needs costly medical care. As the two work closely together, an unexpected bond grows between them, and the film follows a tender and complicated romance shaped by loyalty, misunderstandings, emotional conflicts and difficult choices. Veterans Kovai Sarala, Thambi Ramaiah, Chinni Jayanth and Sampath Raj, along with VJ Parvathy, add lighter moments. The film's portrait of a quieter, less touristy Goa, captured by cinematographer Prasanna S Kumar, gives it a distinct look, while Siddhu Kumar's music, including the Sid Sriram-sung track Po Podhum Po, carries much of its emotion.",
+   "production": [
+    "Madhav Media"
+   ],
+   "crew": {
+    "Director": [
+     "Sasi"
+    ],
+    "Writer": [
+     "Sasi"
+    ],
+    "Producer": [
+     "Balaji Kapa",
+     "Arun Arunachalam"
+    ],
+    "Music": [
+     "Siddhu Kumar"
+    ],
+    "Cinematography": [
+     "Prasanna S Kumar"
+    ],
+    "Editor": [
+     "M. Subarak",
+     "M Subarak"
+    ],
+    "Cinematographer": [
+     "Prasanna Kumar"
+    ]
+   },
+   "cast": [
+    {
+     "name": "Harish Kalyan",
+     "character": "Vinoth"
+    },
+    {
+     "name": "Siddhi Idnani",
+     "character": "Fenny"
+    },
+    {
+     "name": "Kovai Sarala",
+     "character": ""
+    },
+    {
+     "name": "Thambi Ramaiah",
+     "character": ""
+    },
+    {
+     "name": "Chinni Jayanth",
+     "character": ""
+    },
+    {
+     "name": "Sampath Raj",
+     "character": ""
+    },
+    {
+     "name": "M. Rinil",
+     "character": ""
+    },
+    {
+     "name": "VJ Parvathy",
+     "character": ""
+    }
+   ],
+   "songs": [
+    {
+     "title": "Po Podhum Po",
+     "singers": "Sid Sriram",
+     "lyricist": ""
+    }
+   ],
+   "trailerYoutubeId": null,
+   "criticsPraise": "Reviewers liked the lively lead pair, Harish Kalyan's natural performance, the fresh, less touristy look at Goa and Siddhu Kumar's songs, especially the Sid Sriram number.",
+   "highlights": [
+    "Direct-to-digital Deepavali premiere on ZEE5 after a long-delayed release (shot from 2019)",
+    "Trailer unveiled by director Karthik Subbaraj",
+    "Directed by Sasi of Poo and Pichaikkaran",
+    "Sid Sriram's 'Po Podhum Po' singled out as the album's standout"
+   ],
+   "boxOffice": [],
+   "sources": [
+    "https://skip.movie/tamil/ott/",
+    "https://ottasia.com/blog/ott-releases-india-november-2026?country=US",
+    "https://www.filmibeat.com/top-listing/new-ott-releases-this-week-in-tamil-2026-netflix-aha-prime-video-sunnxt-zee5-jiohotstar-and-sonyliv-5-1080.html",
+    "https://www.filmibeat.com/tamil/movies/nooru-kodi-vaanavil/cast-crew.html",
+    "https://www.filmibeat.com/tamil/movies/nooru-kodi-vaanavil.html",
+    "https://newstodaynet.com/2026/10/30/nooru-kodi-vaanavil-trailer-out-film-to-premiere-on-nov-6/",
+    "https://www.m9.news/ott-review/nooru-kodi-vaanavil-zee5-movie-review/",
+    "https://filmibeat.com/tamil/movies/nooru-kodi-vaanavil/ott.html",
+    "https://www.flickonclick.com/nooru-kodi-vaanavil-review/",
+    "https://www.esquireindia.co.in/entertainment/what-to-stream/new-tamil-telugu-ott-releases-this-week-nov-2-8-anakapalli-balu-geetha-meesaya-murukku-2-nooru-kodi-vaanavil-the-grand-master-7-start-boys-jiohotstar-zee5"
+   ],
+   "postCredit": null,
+   "familyFriendly": null,
+   "expectedOttWindowDays": null,
+   "tvChannel": null,
+   "tvPremiereDate": null,
+   "factCheck": "Verified, details pending"
+  },
+  {
+   "id": "NS-M00015",
+   "slug": "mookuthi-amman-2-2026",
+   "title": "Mookuthi Amman 2",
+   "aka": [
+    "Mookuthi Amman 2: Mahasakthi",
+    "Telugu: Mookuthi Amman 2 - Maha Sakthi",
+    "Mookuthi Amman 2: Mahasakthi",
+    "Telugu: Mookuthi Amman 2 - Maha Sakthi"
+   ],
+   "year": 2026,
+   "originalLanguage": "Tamil",
+   "dubbed": false,
+   "stage": "in_theatres",
+   "theatricalDate": "2026-11-06",
+   "directToOtt": false,
+   "ottDate": null,
+   "ottPlatform": null,
+   "ottUrl": null,
+   "bookingUrl": null,
+   "audio": [
+    "Tamil"
+   ],
+   "subtitles": [],
+   "certificate": "U/A 16+",
+   "runtimeMin": 145,
+   "genres": [
+    "Fantasy",
+    "Devotional",
+    "Action"
+   ],
+   "tagline": "Mahasakthi",
+   "synopsis": "Mookuthi Amman 2 is a devotional fantasy entertainer directed by Sundar C, bringing Nayanthara back as the nose-ring goddess she first played in the 2020 hit Mookuthi Amman. Cast member Urvashi has said the sequel tells a fresh story rather than continuing the first film. Nayanthara plays Sakthi, a spirited police constable in Chennai who lives with her adoptive mother, played by Urvashi, and spends her days standing up to local goons. At night, strange spirits and visions urge her to start a new life in a remote village. What Sakthi does not yet know, but the audience does, is that she is the human form of the guardian deity Mookuthi Amman. When mother and daughter settle in the village of Mailanji, their troubles follow them in the shape of a ruthless politician played by Duniya Vijay. Regena Cassandrra plays Bhaira, a woman whose painful history with the goddess sits at the heart of the story. Mounted on a large scale with heavy visual effects and a score by Hiphop Tamizha, the film pays tribute to classic Tamil Amman films while exploring themes of motherhood, female rage, divine responsibility and a goddess who can recognise her own mistakes, including a sequence in which several goddesses unite.",
+   "production": [
+    "Vels Film International",
+    "Avni Cinemax",
+    "Rowdy Pictures",
+    "IVY Entertainment"
+   ],
+   "crew": {
+    "Director": [
+     "Sundar C"
+    ],
+    "Writer": [
+     "Sundar C",
+     "Venkat Raghavan"
+    ],
+    "Producer": [
+     "Ishari K. Ganesh",
+     "Khushbu Sundar",
+     "Kushmitha Ganesh",
+     "Vignesh Shivan",
+     "Ishan Saksena"
+    ],
+    "Music": [
+     "Hiphop Tamizha"
+    ],
+    "Cinematography": [
+     "Gopi Amarnath"
+    ],
+    "Editor": [
+     "Fenny Oliver"
+    ]
+   },
+   "cast": [
+    {
+     "name": "Nayanthara",
+     "character": "Sakthi / Mookuthi Amman"
+    },
+    {
+     "name": "Duniya Vijay",
+     "character": "Politician (antagonist)"
+    },
+    {
+     "name": "Regena Cassandrra",
+     "character": "Bhaira"
+    },
+    {
+     "name": "Urvashi",
+     "character": "Sakthi's adoptive mother"
+    },
+    {
+     "name": "Myna Nandhini",
+     "character": ""
+    },
+    {
+     "name": "Ramachandra Raju",
+     "character": ""
+    },
+    {
+     "name": "Abhinaya",
+     "character": ""
+    },
+    {
+     "name": "Singampuli",
+     "character": ""
+    },
+    {
+     "name": "Varshini Venkat",
+     "character": ""
+    },
+    {
+     "name": "Nithin Sathya",
+     "character": ""
+    },
+    {
+     "name": "Y. G. Mahendran",
+     "character": ""
+    },
+    {
+     "name": "Sneha",
+     "character": ""
+    }
+   ],
+   "songs": [],
+   "trailerYoutubeId": null,
+   "criticsPraise": "Critics credited Nayanthara with carrying the film convincingly as both constable and goddess, and noted its nostalgic embrace of classic Amman-film spectacle and its focus on women of power. Reviews also found the template familiar, with uneven VFX and comedy (Hollywood Reporter India).",
+   "highlights": [
+    "Nayanthara returns to her popular goddess role from Mookuthi Amman (2020)",
+    "Mounted on a reported budget of over Rs 100 crore, a large scale for a female-led Tamil film",
+    "Box office surpassed Sardar 2's lifetime India collection (Koimoi)",
+    "Released for Diwali 2026"
+   ],
+   "boxOffice": [],
+   "sources": [
+    "https://www.newsbytesapp.com/news/entertainment/mookuthi-amman-2-opens-nov-6-with-ott-deal-undisclosed/tldr",
+    "https://www.filmibeat.com/tamil/news/2026/mookuthi-amman-2-ott-release-where-watch-nayanthara-regina-cassandra-film-after-its-theatrical-run-537475.html",
+    "https://en.wikipedia.org/wiki/Mookuthi_Amman_2",
+    "https://www.sacnilk.com/news/mookuthi-amman-2-gets-ua-16-certification-as-nayantharas-100-cr-epic-gears-up-for-diwali",
+    "https://www.hollywoodreporterindia.com/reviews/theatrical/mookuthi-amman-2-movie-review-nayanthara-leads-this-campy-but-generic-amman-film",
+    "https://www.koimoi.com/box-office/mookuthi-amman-2-box-office-registers-nayantharas-2nd-lowest-opening-week-of-2026-in-india/",
+    "https://www.filmibeat.com/tamil/news/2026/mookuthi-amman-2-tamil-nadu-box-office-collection-day-9-nears-26-crore-worldwide-gross-538109.html",
+    "https://www.pinkvilla.com/entertainment/south/mookuthi-amman-2-nayantharas-fantasy-films-sequel-closes-huge-ott-deal-heres-what-we-know-1405005",
+    "https://www.dtnext.in/entertainment/cinema/mookuthi-amman-2-review-amman-saves-herself-in-this-vfx-heavy-devotional-entertainer",
+    "https://www.gulte.com/moviereviews/440480/mookuthi-amman-2-maha-sakthi-review",
+    "https://www.hollywoodreporterindia.com/features/insight/mookuthi-amman-2-teaser-nayantharas-divine-mahasakthi-set-to-return-this-november",
+    "https://www.koimoi.com/box-office/mookuthi-amman-2-box-office-where-does-it-stand-among-kollywood-sequels-of-2026/"
+   ],
+   "postCredit": null,
+   "familyFriendly": null,
+   "expectedOttWindowDays": null,
+   "tvChannel": null,
+   "tvPremiereDate": null,
+   "factCheck": "Verified, details pending"
+  },
+  {
+   "id": "NS-M00024",
+   "slug": "i-m-game-2026",
+   "title": "I'm Game",
+   "aka": [],
+   "year": 2026,
+   "originalLanguage": "Malayalam",
+   "dubbed": true,
+   "stage": "on_ott",
+   "theatricalDate": "2026-09-03",
+   "directToOtt": false,
+   "ottDate": "2026-11-06",
+   "ottPlatform": "JioHotstar",
+   "ottUrl": null,
+   "bookingUrl": null,
+   "audio": [
+    "Malayalam",
+    "Tamil",
+    "Telugu",
+    "Hindi",
+    "Kannada"
+   ],
+   "subtitles": [],
+   "certificate": "UA 16+",
+   "runtimeMin": 173,
+   "genres": [
+    "Fantasy",
+    "Action",
+    "Thriller",
+    "Sports"
+   ],
+   "tagline": null,
+   "synopsis": "I'm Game is a fantasy-action thriller directed by Nahas Hidhayath, his second film after RDX, and produced by Dulquer Salmaan's Wayfarer Films. Dulquer plays Dan John, a wealthy but aimless businessman in Hyderabad whose addiction to gambling and sports betting is slowly ruining his business and his relationships. During a betting session, chaos breaks out and leads to a chase that ends in a serious road accident, and Dan loses his hand. He gets a second chance through a hand transplant, and the donor turns out to be Vignesh 'Vicky' Das (Antony Varghese), a gifted cricketer with the Madras Raging Bulls. As Dan recovers with the help of his physiotherapist Isha (Kayadu Lohar), he finds himself drawn into the world Vicky left behind, a world shaped by big money, high-stakes cricket and powerful gambling kingpin David Abraham, played by filmmaker Mysskin in his Malayalam acting debut. The film mixes sports, crime and a touch of the fantastic, exploring greed, wealth and redemption. It features large-scale action by stunt duo Anbariv, music by Jakes Bejoy, and cinematography by Jimshi Khalid. Kathir, Vinay Forrt and Samyuktha Viswanathan co-star. It released in Malayalam, Tamil, Telugu, Hindi and Kannada.",
+   "production": [
+    "Wayfarer Films"
+   ],
+   "crew": {
+    "Director": [
+     "Nahas Hidhayath"
+    ],
+    "Writer": [
+     "Nahas Hidhayath (story)",
+     "Sajeer Baba",
+     "Ismail Aboobacker",
+     "Bilal Moidu (screenplay)",
+     "Adarsh Sukumaran",
+     "Shabas Rasheed (dialogues)"
+    ],
+    "Producer": [
+     "Dulquer Salmaan",
+     "Jom Varghese"
+    ],
+    "Music": [
+     "Jakes Bejoy"
+    ],
+    "Cinematography": [
+     "Jimshi Khalid"
+    ],
+    "Editor": [
+     "Chaman Chacko",
+     "Chaman Chakko"
+    ]
+   },
+   "cast": [
+    {
+     "name": "Dulquer Salmaan",
+     "character": "Dan John"
+    },
+    {
+     "name": "Kayadu Lohar",
+     "character": "Isha"
+    },
+    {
+     "name": "Antony Varghese",
+     "character": "Vignesh 'Vicky' Das"
+    },
+    {
+     "name": "Mysskin",
+     "character": "David Abraham"
+    },
+    {
+     "name": "Kathir",
+     "character": "Jason Antony"
+    },
+    {
+     "name": "Vinay Forrt",
+     "character": "Freddy"
+    },
+    {
+     "name": "Samyuktha Viswanathan",
+     "character": "Tharini"
+    },
+    {
+     "name": "Jayasudha",
+     "character": "Mercy John"
+    },
+    {
+     "name": "Shyamaprasad",
+     "character": "John"
+    },
+    {
+     "name": "Parth Tiwari",
+     "character": "Shaurya"
+    },
+    {
+     "name": "Ashvin Mathew",
+     "character": "Dr. Sam Mathew"
+    }
+   ],
+   "songs": [
+    {
+     "title": "Mazhavillaye",
+     "singers": "Armaan Malik",
+     "lyricist": ""
+    },
+    {
+     "title": "Loser",
+     "singers": "Dulquer Salmaan",
+     "lyricist": ""
+    }
+   ],
+   "trailerYoutubeId": null,
+   "criticsPraise": null,
+   "highlights": [
+    "Mysskin's Malayalam acting debut",
+    "Simultaneous five-language pan-India release, including EPIQ and P[XL] premium formats",
+    "Seventh-highest-grossing Malayalam film of 2026 worldwide (as reported by The Week)",
+    "Filmed over 156 days across 100+ South Indian locations"
+   ],
+   "boxOffice": [],
+   "sources": [
+    "https://ottasia.com/blog/ott-releases-india-november-2026?country=US",
+    "https://www.filmibeat.com/top-listing/new-ott-releases-this-week-in-tamil-2026-netflix-aha-prime-video-sunnxt-zee5-jiohotstar-and-sonyliv-5-1080.html",
+    "https://filmibeat.com/malayalam/movies/im-game/cast-crew.html",
+    "https://filmibeat.com/malayalam/movies/im-game/story.html",
+    "https://en.wikipedia.org/wiki/I%27m_Game_(2026_film)",
+    "https://www.theweek.in/news/entertainment/2026/10/31/dulquer-salmaans-im-game-ott-release.html",
+    "https://www.onmanorama.com/entertainment/entertainment-news/2026/11/03/dulquer-salmaan-im-game-movie-ott-release-date.html",
+    "https://filmibeat.com/malayalam/news/2026/im-game-new-release-date-dulquer-salmaan-starrer-gets-postponed-to-arrive-in-five-languages-527659.html",
+    "https://madhyamamonline.com/entertainment/dulquers-im-game-gets-ua-16-certificate-set-for-sept-3-release-1550805",
+    "https://ianslive.in/dulquer-salmaans-im-game-cleared-for-release-with-ua-16-certificate--20260901164939",
+    "https://www.hollywoodreporterindia.com/features/insight/dulquer-salmaans-im-game-out-of-onam-race-new-date-announced",
+    "https://www.esquireindia.co.in/entertainment/what-to-stream/im-game-ott-release-when-and-where-to-watch-dulquer-salmaans-action-thriller-online"
+   ],
+   "postCredit": null,
+   "familyFriendly": null,
+   "expectedOttWindowDays": null,
+   "tvChannel": null,
+   "tvPremiereDate": null,
+   "factCheck": "Verified, details pending"
+  },
+  {
+   "id": "NS-M00030",
+   "slug": "train",
+   "title": "Train",
+   "aka": [],
+   "year": null,
+   "originalLanguage": "Tamil",
+   "dubbed": false,
+   "stage": "upcoming",
+   "theatricalDate": "2026-12-04",
+   "directToOtt": false,
+   "ottDate": null,
+   "ottPlatform": null,
+   "ottUrl": null,
+   "bookingUrl": null,
+   "audio": [
+    "Tamil"
+   ],
+   "subtitles": [],
+   "certificate": "U/A",
+   "runtimeMin": null,
+   "genres": [
+    "Action thriller"
+   ],
+   "tagline": null,
+   "synopsis": "Written and directed by Mysskin, who returns to direction after six years, this action thriller is set on a speeding train taken over by dangerous men. As frightened passengers fear for their lives, one man, played by Vijay Sethupathi, stands up to fight back alone.",
+   "production": [],
+   "crew": {
+    "Director": [
+     "Mysskin"
+    ],
+    "Producer": [
+     "Kalaippuli S. Thanu"
+    ],
+    "Cinematographer": [
+     "Fowzia Fathima"
+    ],
+    "Editor": [
+     "Sri Watson"
+    ]
+   },
+   "cast": [
+    {
+     "name": "Vijay Sethupathi",
+     "character": ""
+    },
+    {
+     "name": "Nasser",
+     "character": ""
+    },
+    {
+     "name": "Shruti Haasan",
+     "character": ""
+    },
+    {
+     "name": "Narain",
+     "character": ""
+    },
+    {
+     "name": "K. S. Ravikumar",
+     "character": ""
+    },
+    {
+     "name": "Sampath Raj",
+     "character": ""
+    },
+    {
+     "name": "Kalaiyarasan",
+     "character": ""
+    },
+    {
+     "name": "Yugi Sethu",
+     "character": ""
+    }
+   ],
+   "songs": [],
+   "trailerYoutubeId": null,
+   "criticsPraise": null,
+   "highlights": [],
+   "boxOffice": [],
+   "sources": [
+    "https://telanganatoday.com/vijay-sethupathis-train-to-hit-theatres-worldwide-on-december-4",
+    "https://www.newsbytesapp.com/news/entertainment/sethupathi-shares-poster-and-sets-train-release-december-4-2026/tldr",
+    "https://newstodaynet.com/2026/10/13/mysskins-train-with-vijay-sethupathi-to-release-on-dec-4/",
+    "https://www.hollywoodreporterindia.com/features/insight/train-mysskin-vijay-sethupathi-action-thriller-locks-december-2026-release"
+   ],
+   "postCredit": null,
+   "familyFriendly": null,
+   "expectedOttWindowDays": null,
+   "tvChannel": null,
+   "tvPremiereDate": null,
+   "factCheck": "Verified, details pending"
+  },
+  {
+   "id": "NS-M00031",
+   "slug": "makkal-kaavalan",
+   "title": "Makkal Kaavalan",
+   "aka": [],
+   "year": null,
+   "originalLanguage": "Tamil",
+   "dubbed": false,
+   "stage": "upcoming",
+   "theatricalDate": "2026-12-04",
+   "directToOtt": false,
+   "ottDate": null,
+   "ottPlatform": null,
+   "ottUrl": null,
+   "bookingUrl": null,
+   "audio": [
+    "Tamil"
+   ],
+   "subtitles": [],
+   "certificate": null,
+   "runtimeMin": null,
+   "genres": [
+    "Action drama"
+   ],
+   "tagline": null,
+   "synopsis": "A simple man who wants nothing more than to live with dignity is pushed to choose between giving in and standing up for himself. What starts as one man's fight to get by grows into something bigger, as he becomes a leader he never set out to be. Manikandan leads this cop drama, the first film written and directed by Santhosh Kumar, presented by Pa. Ranjith.",
+   "production": [],
+   "crew": {
+    "Director": [
+     "Santhosh Kumar"
+    ],
+    "Producer": [
+     "Pa. Ranjith"
+    ],
+    "Music Director": [
+     "Nivas K Prasanna"
+    ],
+    "Cinematographer": [
+     "Pratheepan Selvaratnam"
+    ],
+    "Editor": [
+     "Arul Moses"
+    ]
+   },
+   "cast": [
+    {
+     "name": "Manikandan",
+     "character": ""
+    },
+    {
+     "name": "Sabumon Abdusamad",
+     "character": ""
+    },
+    {
+     "name": "Vagai Chandrasekhar",
+     "character": ""
+    },
+    {
+     "name": "Shanmugam Muthusamy",
+     "character": ""
+    },
+    {
+     "name": "Unni Maya",
+     "character": ""
+    },
+    {
+     "name": "Divya Sripada",
+     "character": ""
+    }
+   ],
+   "songs": [],
+   "trailerYoutubeId": null,
+   "criticsPraise": null,
+   "highlights": [],
+   "boxOffice": [],
+   "sources": [
+    "https://www.hollywoodreporterindia.com/features/insight/makkal-kaavalan-manikandans-cop-drama-set-to-release-this-december",
+    "https://newstodaynet.com/2026/09/30/manikandans-makkal-kaavalan-to-hit-screens-on-dec-4/",
+    "https://www.dtnext.in/entertainment/cinema/manikandan-starrer-makkal-kaavalans-makers-release-first-single-ignore-from-film"
+   ],
+   "postCredit": null,
+   "familyFriendly": null,
+   "expectedOttWindowDays": null,
+   "tvChannel": null,
+   "tvPremiereDate": null,
+   "factCheck": "Verified, details pending"
+  },
+  {
+   "id": "NS-M00032",
+   "slug": "thagappan",
+   "title": "Thagappan",
+   "aka": [],
+   "year": null,
+   "originalLanguage": "Tamil",
+   "dubbed": false,
+   "stage": "upcoming",
+   "theatricalDate": "2026-12-24",
+   "directToOtt": false,
+   "ottDate": null,
+   "ottPlatform": null,
+   "ottUrl": null,
+   "bookingUrl": null,
+   "audio": [
+    "Tamil"
+   ],
+   "subtitles": [],
+   "certificate": null,
+   "runtimeMin": null,
+   "genres": [
+    "Family drama"
+   ],
+   "tagline": null,
+   "synopsis": "Set in Madurai and the villages around it, this family drama explores the bond between a father and son, family ties and everyday emotions. It marks Jiiva's return to a rural setting, with Rajisha Vijayan in the female lead.",
+   "production": [],
+   "crew": {
+    "Director": [
+     "R Venkat"
+    ],
+    "Cinematographer": [
+     "M Sukumar"
+    ],
+    "Editor": [
+     "Nagooran Ramachandran"
+    ]
+   },
+   "cast": [
+    {
+     "name": "Jiiva",
+     "character": ""
+    },
+    {
+     "name": "Rajisha Vijayan",
+     "character": ""
+    }
+   ],
+   "songs": [],
+   "trailerYoutubeId": null,
+   "criticsPraise": null,
+   "highlights": [],
+   "boxOffice": [],
+   "sources": [
+    "https://www.dtnext.in/entertainment/cinema/jiivas-thagappan-to-hit-theatres-on-dec-24",
+    "https://www.newkerala.com/news/a/jiivas-thagappan-hit-screens-december-24-388.htm"
+   ],
+   "postCredit": null,
+   "familyFriendly": null,
+   "expectedOttWindowDays": null,
+   "tvChannel": null,
+   "tvPremiereDate": null,
+   "factCheck": "Verified, details pending"
+  }
+ ]
+}
